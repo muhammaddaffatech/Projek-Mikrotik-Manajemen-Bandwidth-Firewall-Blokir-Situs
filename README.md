@@ -40,7 +40,6 @@ Jalur **PC VIP** mendapatkan akses internet penuh tanpa limit bandwidth dan beba
   * **Layer 7 Protocol:** `kai.id` — aktif setiap saat.
 
 File konfigurasi: [Management-Bandwitdh&Blokir-Situs_fix.rsc](./Management-Bandwitdh&Blokir-Situs_fix.rsc) *(identity router: `daffa F`; password Wi-Fi disembunyikan otomatis oleh `/export` RouterOS v7)*
-disembunyikan oleh `/export` RouterOS v7)*
 
 ---
 
